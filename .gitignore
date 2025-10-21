@@ -1,0 +1,32 @@
+# Data and outputs (don't upload)
+output/
+rgb_anon_trainvaltest/
+test_data/
+
+# Model weights and caches
+*.pth
+*.pth.tar
+*.ckpt
+*.pt
+*.npz
+
+# Python / environment
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.env
+venv/
+*.egg-info/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# system files
+.DS_Store
+thumbs.db
+
+# large dirs you may want to ignore
+data/
+models/
+checkpoints/
